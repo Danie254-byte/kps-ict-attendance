@@ -1,1 +1,7 @@
-﻿_site
+node_modules/
+.env
+logs/*.log
+uploads/profiles/*
+!uploads/profiles/.gitkeep
+reports/*
+!reports/.gitkeep
